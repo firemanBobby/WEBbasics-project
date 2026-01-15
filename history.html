@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/info_pages.css">
+    <script src="scripts/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="menu row" id="menu">
+            <a class="menu__item col-2" href="index.html">Начало</a>
+            <a class="menu__item col-2" href="nature.html">Природа</a>
+            <a class="menu__item col-2" href="culture.html">Култура</a>
+            <a class="menu__item col-2" href="cities.html">Градове</a>
+            <a class="menu__item col-2" href="history.html">История</a>
+            <a class="menu__item col-2" href="contacts.html">Контакти</a>
+        </div>
+    </nav>
+    <header>
+        <div class="row header">
+            <div class="col-6 col-s-12 header__title">
+                <div class="header__title--half">
+                    <h1 class="header__title--big">Културното наследство на България</h1>
+                </div>
+                <div class="header__title--half">
+                    <a class="header__title--small" href="#anchor">
+                        Започни своята обиколка из вековната ни история
+                    </a>
+                </div>
+                
+            </div>
+            
+            <img class="col-6 col-s-9 header__pic" src="images/history/madarski-konnik.jpg" alt="Мадарския конник">
+        </div>
+    </header>
+    <main>
+        <article>
+            <div class="row article">
+                <p class="col-12 article__content__text"> Земите на днешна България са станали свидетели на смяната на не малък брой цивилизации. Някой от тях са оставили повече от други, 
+                    като най-открояващи са Траките и Римската империя. Тяхното наследство се е съхранило и до днес на някой места в България. <br> <br>
+                    Историята на българите по тези земи започва през 681г. със създаването на първата Българска държава. Следващите векове разкриват величествени истории и запомнящи се събития, смяна на царе,
+                    управления, вероизповедания. Макар и след толкова много промени, в България все още стоят останки от отдавна забравени крепости и светилища, напомнящи ни за далечната и 
+                    не чак толкова далечната ни история.
+
+                </p>
+        </article>
+        <article>
+            <div class="row article" id="anchor">
+                <div class="col-6 col-s-12 article__content" id="second">
+                    <h1 class="article__content__title">Крепости</h1>
+                    <p class="article__content__text">България може да се похвлаи с приличен набор от крепости. Някой от тях да добре реставрирани, други не чак толкова. 
+                        Всички те крият в себе си някаква история, заровена под тежестта на времето. Някои от крепостите са били някога славни столици, закрилящи до последно своите обитатели. 
+                        Много от информацията за по-известните крепости в България е лесно достъпна, като даже съществуват музеи посветени на историята им. Красотата на крепостите е подчертана
+                        от изящната природа, разкриваща спиращи дъха гледки, както и невероятна атмосфера, ппренасяща те векове назад. 
+                    </p>
+                </div>
+                <div class="col-6 col-s-12 container article__content" id="first">   
+                    <div class="show">
+                        <img class="container__pic slide1__pic" src="images/history/forts/Baba_Vida.jpg" alt="Баба Вида">
+                        <img class="container__pic slide1__pic" src="images/history/forts/Belogradchik_Fortress_Entrance.jpg" alt="Белоградчик">
+                        <img class="container__pic slide1__pic" src="images/history/forts/kaliakra.webp" alt="Калиакра">
+                        <img class="container__pic slide1__pic" src="images/history/forts/Pliska-bazilika.jpg" alt="Плиска">
+                        <img class="container__pic slide1__pic" src="images/history/forts/tsarevets.jpg" alt="Царевец">
+                        <img class="container__pic slide1__pic" src="images/history/forts/veliki_preslav.jpg" alt="Велики Преслав">
+                        <button class="button button--next" onclick="firstSlide(1)"></button>
+                        <button class="button button--previous" onclick="firstSlide(-1)"></button>
+                        <div class="hint" id="slide1">Баба Вида</div>
+                    </div>
+                </div>  
+            </div>
+        </article>
+        <article>
+            <div class="row article">
+
+                <div class="col-6 col-s-12 article__content">
+                    <h1 class="article__content__title">Манастири и светилища</h1>
+                    <p class="article__content__text">Религията е съществувала по българските земи от древни времена. В днешно време основната религия по тези земи е Християнството. Основно,
+                        Християнството се свързва с манастири и църкви, които по българските земи се намират в изобилие. Някога тези земи са били населени от езически народи. Все още се носят легенди около
+                        техните светилища. Такъв народ са били траките и римляните, от които днес продължаваме да намираме изгубени следи. 
+
+                    </p>
+                </div>
+                <div class="col-6 col-s-12 container article__content">   
+                    <div class="show">
+                        <img class="container__pic slide2__pic" src="images/history/monasteries/aladzha.jfif" alt="Аладжа манастир">
+                        <img class="container__pic slide2__pic" src="images/history/monasteries/dryanovski.webp" alt="Дряновски манастир">
+                        <img class="container__pic slide2__pic" src="images/history/monasteries/krastova.jpg" alt="Кръстова гора">
+                        <img class="container__pic slide2__pic" src="images/history/monasteries/perperikon.jpg" alt="Перперикон">
+                        <img class="container__pic slide2__pic" src="images/history/monasteries/rilski.jpg" alt="Рилски манастир    ">
+                        <button class="button button--next" onclick="secondSlide(1)"></button>
+                        <button class="button button--previous" onclick="secondSlide(-1)"></button>
+                        <div class="hint" id="slide2" style="right: 0;">Аладжа манастир</div>
+                    </div>
+                </div>  
+            </div>
+        </article>
+        <p class="linkToMenu">
+            <a href="#menu" class="toMenu" title="Начало">Към начало</a>
+        </p>
+        
+    </main>
+    <script>
+        $(document).ready(function() {
+            $(".header__title--small, .toMenu").mouseenter(function() {
+                $(this).css("color","red")
+            })
+            $(".header__title--small, .toMenu").mouseout(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            $(".header__title--small, .toMenu").mousedown(function() {
+                $(this).css("color","gray")
+            })
+            $(".header__title--small, .toMenu").mouseup(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            if (window.innerWidth > 600) {
+                $("#first").insertBefore($("#second"));
+            };
+            $(window).resize(function(){
+                if (window.innerWidth < 600) {
+                    $("#second").insertBefore($("#first"));
+                };
+                if (window.innerWidth > 600) {
+                    $("#first").insertBefore($("#second"));
+            };
+            });        
+        });
+        
+    </script>
+    <script src="scripts/slideshow.js"></script>
+</body>
+</html>

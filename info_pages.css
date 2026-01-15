@@ -1,0 +1,123 @@
+.header {
+    height: 40vw;
+}
+
+.header__title {
+    text-align: center;
+    height: 100%;
+}
+
+.header__title--half {
+    align-content: center;
+    height: 50%;
+}
+
+.header__title--big {
+    font-size: 6vw;
+}
+
+.header__title--small{
+    color: rgb(27, 165, 0);
+    font-size: 3vw;
+}
+
+
+.header__pic {
+    height: 100%;   
+}
+
+.article {
+    height: auto;
+    margin-top: 1vw;
+    text-align: center;
+}
+
+.article__content {
+    height: 100%;
+    align-content: center;
+}
+
+.article__content__title {
+    font-size: 3vw;
+}
+
+.article__content__text {
+    margin-top: 1vw;
+}
+
+.container {
+    padding: 5px;
+}
+
+.container__pic {
+    display: none;
+    height: 38vw;
+    width: 100%;
+} 
+
+.show {
+    height: 100%;
+    position: relative;
+}
+
+.button {
+    width: 20%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    background-color: rgba(240, 248, 255, 0);
+    border: none;
+    right: 80%;
+}
+
+.hint {
+    position: absolute;
+    font-size: 2vw;
+    height: 7%;
+    width: auto;
+    top: 93%;
+    background-color: rgba(0, 0, 0, 0.719);
+    color: white;
+    padding: 0px 7px;
+}
+
+.button:hover {
+    background-color: rgba(0, 0, 0, 0.445);
+}
+
+.button--next {
+    left: 80%;
+}
+
+@media only screen and (max-width: 600px) {
+
+    .header {
+        height: auto;
+    }
+    .header__title--big {
+        font-size: 10vw;
+        padding: 2.5vw;
+    }
+    .header__title--small {
+        font-size: 5vw;
+        padding: 2vw;
+    }
+    .header__pic {
+        margin-left: 12.5vw;
+    }
+    .article {
+        height: auto;
+    }
+    .container__pic {
+        height: 60vw;
+    }
+    .article__content__title {
+        font-size: 8vw;
+    }
+    .article__content__text {
+        font-size: 4vw;
+    }
+    .hint {
+        font-size: 4vw;
+    }
+  }

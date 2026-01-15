@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="menu row" id="menu">
+            <a class="menu__item col-2" href="index.html">Начало</a>
+            <a class="menu__item col-2" href="nature.html">Природа</a>
+            <a class="menu__item col-2" href="culture.html">Култура</a>
+            <a class="menu__item col-2" href="cities.html">Градове</a>
+            <a class="menu__item col-2" href="history.html">История</a>
+            <a class="menu__item col-2" href="contacts.html">Контакти</a>
+        </div>
+    </nav>
+    <main class="row">
+        
+            <div class="form col-8 col-s-12">
+                <form action="">
+                    <h1 class="header row">Контакти</h1>
+                    <p class="text">
+                        <a href="#anc" class="text row">За повече информация може да се свържете с нас или да ни намерите на адреса по-долу</a>
+                    </p>
+                    
+                        <div class="row">
+                            <div class="col-6 label">
+                                <label for="firstname">Име:</label>
+                                
+                            </div>
+                            <div class="col-6 input">
+                                <input type="text" id="firstname" name="firstname"> 
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6 label">
+                                <label for="familyname">Фамилия:</label>
+                                
+                            </div>
+                            <div class="col-6 input">
+                                <input type="text" id="familyname" name="familyname"> 
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6 label">
+                                <p id="gender">Пол:</p>
+                                
+                            </div>
+                            <div class="col-6 input">
+                                <input type="radio" id="male" name="gender" value="male">
+                                <label for="male">Мъж</label>
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Жена</label>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6 label">
+                                <label for="age">Години:</label>
+                                
+                            </div>
+                            <div class="col-6 input">
+                                <select name="age" id="age">
+                                    <option value="0-18">0-18</option>
+                                    <option value="18-64">18-64</option>
+                                    <option value="64+">64+</option>
+                                </select> 
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6 label">
+                                <label for="message">Съобщение:</label>
+                            </div>
+                            <div class="col-6 input">
+                                <textarea id="message" name="message"></textarea> 
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-3 button">
+                                <input id="button" type="submit" value="Изпрати">
+                            </div>
+                            
+                        </div>
+                </form>        
+            </div>
+        
+        <div class="contacts col-8 col-s-12">
+           <iframe id="anc" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2165.0840777881826!2d27.931441877775576!3d43.2118185465217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a4541aac9da1ab%3A0x780f7a1dbc94222a!2sNaval%20Academy%20%22N.%20Vaptsarov%22!5e1!3m2!1sen!2sbg!4v1735039239132!5m2!1sen!2sbg"
+            style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <address>
+                Боян Карамфилов <br>
+                ВВМУ "Н. Й. Вапцаров" <br>
+                ул. "Васил Друмев" 73 <br>
+                гр. Варна <br>
+                0888888888
+            </address> 
+        </div>
+        <p class="linkToMenu" style="width: 50%; margin-left: 25%;">
+            <a href="#menu" class="toMenu" title="Начало">Към началото</a>
+        </p>
+        
+    </main>
+    <script>
+        $(document).ready(function() {
+            $(".text, .toMenu").mouseenter(function() {
+                $(this).css("color","red")
+            })
+            $(".text, .toMenu").mouseout(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            $(".text, .toMenu").mousedown(function() {
+                $(this).css("color","gray")
+            })
+            $(".text, .toMenu").mouseup(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })      
+        });
+    </script>
+</body>
+</html>

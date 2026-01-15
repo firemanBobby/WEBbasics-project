@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Култура</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/info_pages.css">
+    <link rel="stylesheet" href="styles/common.css">
+    <script src="scripts/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div id="menu" class="menu row">
+            <a class="menu__item col-2" href="index.html">Начало</a>
+            <a class="menu__item col-2" href="nature.html">Природа</a>
+            <a class="menu__item col-2" href="culture.html">Култура</a>
+            <a class="menu__item col-2" href="cities.html">Градове</a>
+            <a class="menu__item col-2" href="history.html">История</a>
+            <a class="menu__item col-2" href="contacts.html">Контакти</a>
+        </div>
+    </nav>
+    <header>
+        <div class="row header">
+            <div class="col-6 col-s-12 header__title">
+                <div class="header__title--half">
+                    <h1 class="header__title--big">Традициите и забавленията на българите </h1>
+                </div>
+                <div class="header__title--half">
+                    <a class="header__title--small" href="#anchor">
+                        Опознай българската култура
+                    </a>
+                </div>
+                
+            </div>
+            
+            <img class="col-6 col-s-9 header__pic" src="images/culture/cover.jpg" alt="Народни танци">
+        </div>
+    </header>
+    <main>
+        <article>
+            <div class="row article" id="anchor">
+                <div class="col-6 col-s-12 article__content" id="second">
+                    <h1 class="article__content__title">Обичаи</h1>
+                    <p class="article__content__text">В българската култура присъстват много обичаи, обреди, танци, празници и други подобни събития. Техните корени могат да бъдат както християнски,
+                        така и езически. Много от традиционните български обичаи са съхранени и до днес. Българските обичаи могат да бъдат както весели, така и тъжни, а могат да бъдат и просто ритуали.
+                        В Българската култура са дълбоко вкоренени песните танците, които съпровождат почти всеки обичаи. България е разделена на 6 фолклорни области като всяка от тях се различава от останалите
+                        със своите бит, поминък, облекло, географски особености, обичаи и традиции.
+                        
+                    </p>
+                </div>
+                <div class="col-6 col-s-12 container article__content" id="first">   
+                    <div class="show">
+                        <img class="container__pic slide1__pic" src="images/culture/traditions/koledari.jpg" alt="Коледари">
+                        <img class="container__pic slide1__pic" src="images/culture/traditions/kukeri-7.webp" alt="Кукери">
+                        <img class="container__pic slide1__pic" src="images/culture/traditions/lazarovden.webp" alt="Лазарки">
+                        <img class="container__pic slide1__pic" src="images/culture/traditions/nestinari.jpg" alt="Нестинарка">
+                        <img class="container__pic slide1__pic" src="images/culture/traditions/pirinsko.jpg" alt="Пиринско хоро">
+                        <button class="button button--next" onclick="firstSlide(1)"></button>
+                        <button class="button button--previous" onclick="firstSlide(-1)"></button>
+                        <div class="hint" id="slide1">Коледари</div>
+                    </div>
+                </div>  
+            </div>
+        </article>
+        <article>
+            <div class="row article">
+
+                <div class="col-6 col-s-12 article__content">
+                    <h1 class="article__content__title">Музеи и паметници</h1>
+                    <p class="article__content__text">Едни от местата на които човек може да се запознае с България и нейната история и култура са музеите и паметниците. От тях човек може да научи за 
+                        бита и поминъка на хората, за историята им, за традициите, за изкуството, за науката и за още много други неща, характерни за нашите географски ширини. Когато човек влезе в музей
+                        или гледа паметник, той се потапя в един друг свят и научава много за него, обогатявайки своята култура и житейски опит. България е много подходящо място за такъв вид туризъм
+                        заради броя на тези обекти, както и тяхното качество. Много от тези места са създадени изцяло за обикновения човек, който се интересува от историите там.
+                    </p>
+                </div>
+                <div class="col-6 col-s-12 container article__content">   
+                    <div class="show">
+                        <img class="container__pic slide2__pic" src="images/culture/museums/etar.jpg" alt='Етнографски музей "Етър"'>
+                        <img class="container__pic slide2__pic" src="images/culture/museums/hanche.jpg" alt="Къкринското ханче">
+                        <img class="container__pic slide2__pic" src="images/culture/museums/shipka.webp" alt="Шипка">
+                        <img class="container__pic slide2__pic" src="images/culture/museums/shumen.webp" alt='"Създателите на българската държава"'>
+                        <img class="container__pic slide2__pic" src="images/culture/museums/zheravna.jpeg" alt="Село Жеравна">
+                        <button class="button button--next" onclick="secondSlide(1)"></button>
+                        <button class="button button--previous" onclick="secondSlide(-1)"></button>
+                        <div class="hint" id="slide2" style="right: 0;">Етнографски музей "Етъра"</div>
+                    </div>
+                </div>  
+            </div>
+        </article>
+        <p class="linkToMenu">
+            <a href="#menu" class="toMenu" title="Начало">Към начало</a>
+        </p>
+        
+    </main>
+    <script>
+        $(document).ready(function() {
+            $(".header__title--small, .toMenu").mouseenter(function() {
+                $(this).css("color","red")
+            })
+            $(".header__title--small, .toMenu").mouseout(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            $(".header__title--small, .toMenu").mousedown(function() {
+                $(this).css("color","gray")
+            })
+            $(".header__title--small, .toMenu").mouseup(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            if (window.innerWidth > 600) {
+                $("#first").insertBefore($("#second"));
+            };
+            $(window).resize(function(){
+                if (window.innerWidth < 600) {
+                    $("#second").insertBefore($("#first"));
+                };
+                if (window.innerWidth > 600) {
+                    $("#first").insertBefore($("#second"));
+            };
+            });        
+        });
+        
+    </script>
+    <script src="scripts/slideshow.js"></script>
+</body>
+</html>

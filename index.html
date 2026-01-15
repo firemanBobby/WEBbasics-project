@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Начална Страница</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <script src="scripts/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div id="menu" class="menu row">
+            <a class="menu__item col-2" href="index.html">Начало</a>
+            <a class="menu__item col-2" href="nature.html">Природа</a>
+            <a class="menu__item col-2" href="culture.html">Култура</a>
+            <a class="menu__item col-2" href="cities.html">Градове</a>
+            <a class="menu__item col-2" href="history.html">История</a>
+            <a class="menu__item col-2" href="contacts.html">Контакти</a>
+        </div>
+        
+    </nav>
+    <header>
+        <div class="mainheader row">
+            <div class="col-3 col-s-6 mainheader__box" id="first">
+                <a href="index.html" class="mainheader__slogan">Защото и ние имаме с какво да се гордеем</a>
+            </div>
+            
+            <div class="col-6 col-s-12 mainheader__box" id="second">
+                <h1 class="mainheader__title">България - една привлекателна страна</h1>
+            </div>
+        
+            <a href="index.html" class="col-3 col-s-6 mainheader__box">
+                <img class="mainheader__logo" src="images/index/bulgaria-logo-84077D9CE1-seeklogo.com.png" alt="logo">
+            </a>
+        </div>
+        
+        
+    </header>
+    
+    <main>
+        <div class="row">
+            <p class="col-12 article__content__text"> На пръв поглед малка, България крие много чудеса и съкровища. Със своята богата и красива природа
+            тя е същински бисер. В нея се съчетават както нежни плажове, по които неуморно се
+            разбиват вълни, така и високи, горди планини, приветливо очакващи нови ентусиасти, които да 
+            оценят красотите им.  
+        </p>
+        </div>
+        <div class="row">
+            <img class="map col-6 col-s-9" src="images/index/karta.jpg" alt="Карта на България">
+            <p class="col-6 col-s-12 article__content__text">Легендата гласи, че когато Бог раздавал земя на народите, 
+                Българите закъснели и земята била свършила и затова. Като обещетения, те били дарени с късче от рая! <br><br>
+                Въпреки своята <a href="nature.html" style="color: rgb(184, 1, 47);" id="nat" title="Природа">красива природа</a> обаче, България пази още много съкровища. 
+                Сред тях са <a href="culture.html" style="color: #0080f8;" id="cul" title="Култура">културата и фолклорът</a>  на народа,
+                <a href="cities.html" style="color: #bd0495;" id="cit" title="Градове">живописните градове</a> , всеки със своя характерен чар,
+                 както и <a href="history.html" style="color: #f80000;" id="his" title="История">вековната история</a>  на един народ! <br><br>
+                
+                Всички тези неща можеш да откриеш в другите страници! :) <br><br>
+
+                <a href="#menu" class="toMenu" title="Начало">Към начало</a>
+
+
+                </p>
+        </div>
+        
+    </main>
+    <footer>
+        <address>
+            Боян Карамфилов <br>
+            ВВМУ "Н. Й. Вапцаров" <br>
+            ул. "Васил Друмев" 73 <br>
+            гр. Варна <br>
+            0888888888
+        </address>
+    </footer>
+    <script>
+        $(document).ready(function() {
+            $(".mainheader__slogan").mouseenter(function() {
+                $(this).css("color","red")
+            })
+            $(".mainheader__slogan").mouseout(function() {
+                $(this).css("color","orange")
+            })
+            $(".mainheader__slogan").mousedown(function() {
+                $(this).css("color","gray")
+            })
+            $(".mainheader__slogan").mouseup(function() {
+                $(this).css("color","orange")
+            })
+            $("p > a").mouseenter(function() {
+                $(this).css("color","orange")
+            })
+            $("p > a").mousedown(function() {
+                $(this).css("color","gray")
+            })
+            $("#nat").mouseup(function() {
+                $(this).css("color","rgb(184, 1, 47)")
+            })
+            $("#nat").mouseout(function() {
+                $(this).css("color","rgb(184, 1, 47)")
+            })
+            $("#cul").mouseup(function() {
+                $(this).css("color","#0080f8")
+            })
+            $("#cul").mouseout(function() {
+                $(this).css("color","#0080f8")
+            })
+            $("#cit").mouseup(function() {
+                $(this).css("color","#bd0495")
+            })
+            $("#cit").mouseout(function() {
+                $(this).css("color","#bd0495")
+            })
+            $("#his").mouseup(function() {
+                $(this).css("color","#f80000")
+            })
+            $("#his").mouseout(function() {
+                $(this).css("color","#f80000")
+            })
+            $(".toMenu").mouseup(function() {
+                $(this).css("color","rgb(49, 201, 19)")
+            })
+            $(".toMenu").mouseout(function() {
+                $(this).css("color","rgb(49, 201, 19)")
+            })
+            
+            if (window.innerWidth > 600) {
+                $("#first").insertBefore($("#second"));
+            } else if (window.innerWidth < 600) {
+                $("#second").insertBefore($("#first"));
+            };
+
+            $(window).resize(function(){
+                if (window.innerWidth < 600) {
+                    $("#second").insertBefore($("#first"));
+                } else if (window.innerWidth > 600) {
+                    $("#first").insertBefore($("#second"));
+                };
+                
+            });        
+        });
+        
+    </script>
+</body>
+</html>

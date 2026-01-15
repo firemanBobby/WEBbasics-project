@@ -1,0 +1,94 @@
+.form, .contacts {
+    margin-left: 16.6vw;
+}
+iframe {
+    width: 100%;
+    height: 50vw;
+    min-height: 300px;
+}
+.header {
+    text-align: center;
+    font-size: 7vw;
+    padding: 15px;
+    padding-top: 0px;
+}
+.text {
+    text-align: center;
+    padding: 10px;
+    padding-top: 0px;
+    color: rgb(27, 165, 0);
+}
+
+#gender {
+    color: rgb(1, 109, 1);
+}
+
+#male, #female {
+    margin-left: 4vw;
+}
+
+input[type=text], textarea {
+    padding: 0.5vw;
+    width: 100%;
+}
+textarea {
+    height: 10vw;
+    
+}
+#button {
+    width: 100%;
+    background-color: green;
+    color: white;
+    padding: 0.5vw;
+    border: none;
+    margin: auto;
+}
+#button:hover {
+    background-color: rgb(58, 235, 4);
+}
+.button {
+    margin-left: 37.5%;
+}
+
+address {
+    padding: 15px;
+    font-size: 2vw;
+}
+
+@media only screen and (max-width: 600px) {
+    .form, .contacts {
+        margin-left: 0;
+    }
+    label, .text {
+        font-size: 4vw;
+    }
+    #male, #female {
+        margin-left: 3vw;
+    }
+    input[type=text] {
+        height: 4vw;
+    }
+    select {
+        height: 4vw;
+    }
+    textarea {
+        height: 20vw;
+    }
+    .header {
+        font-size: 8vw;
+        padding: 5px;
+    }
+    #gender {
+        font-size: 4vw;
+    }
+    #button {
+        font-size: 4vw;
+    }
+    .button {
+        margin-top: 0.5vw;
+    }
+    address {
+        font-size: 4vw;
+        padding: 2vw;
+    }   
+}

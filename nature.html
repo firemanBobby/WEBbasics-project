@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Природа</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/info_pages.css">
+    <script src="scripts/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div id="menu" class="menu row">
+            <a class="menu__item col-2" href="index.html">Начало</a>
+            <a class="menu__item col-2" href="nature.html">Природа</a>
+            <a class="menu__item col-2" href="culture.html">Култура</a>
+            <a class="menu__item col-2" href="cities.html">Градове</a>
+            <a class="menu__item col-2" href="history.html">История</a>
+            <a class="menu__item col-2" href="contacts.html">Контакти</a>
+        </div>
+    </nav>
+    <header>
+        <div class="row header">
+            <div class="col-6 col-s-12 header__title">
+                <div class="header__title--half">
+                    <h1 class="header__title--big">Един малък рай на Земята </h1>
+                </div>
+                <div class="header__title--half">
+                    <a class="header__title--small" href="#anchor">
+                        Потопи се в Дълбините на изящната българска природа
+                    </a>
+                </div>
+                
+            </div>
+            
+            <img class="col-6 col-s-9 header__pic" src="images/nature/Belintash.webp" alt="Белинташ">
+        </div>
+    </header>
+    <main>
+        <article>
+            <div class="row article" id="anchor">
+                <div class="col-6 col-s-12 article__content" id="second">
+                    <h1 class="article__content__title">Планини</h1>
+                    <p class="article__content__text">Планините в България заемат голям процент от площта и.
+                        Те са съсредоточени в западна, централна и южна България.
+                        На много места в страната макар да няма планини не липсват възвишения и скални образования.
+                        Българските планини са особено известни със своята зеленина, свеж въздух, спиращи дъха гледки,
+                        и достойни височини. В Българските планини се открояват много върхове, както и природни паркове
+                        подходящи за всякакъв вид туризъм, отдих и спорт. Сред най известните планини са Рила, Пирин 
+                        Родопите, Витоша и разбира се Стара Планина.
+                    </p>
+                </div>
+                <div class="col-6 col-s-12 container article__content" id="first">   
+                    <div class="show">
+                        <img class="container__pic slide1__pic" src="images/nature/mountains/karadzhov-kamak.jpg" alt="Караджов камък">
+                        <img class="container__pic slide1__pic" src="images/nature/mountains/orlovo_oko.jpg" alt="Орлово око">
+                        <img class="container__pic slide1__pic" src="images/nature/mountains/pirin_reservat.jpg" alt="Резерват Пирин">
+                        <img class="container__pic slide1__pic" src="images/nature/mountains/raiskoto_praskalo.jpg" alt="Райското пръскало">
+                        <img class="container__pic slide1__pic" src="images/nature/mountains/seven_rila_lakes.jpeg" alt="Седемте рилски езера">
+                        <button class="button button--next" onclick="firstSlide(1)"></button>
+                        <button class="button button--previous" onclick="firstSlide(-1)"></button>
+                        <div class="hint" id="slide1">Караджов Камък</div>
+                    </div>
+                </div>  
+            </div>
+        </article>
+        <article>
+            <div class="row article">
+
+                <div class="col-6 col-s-12 article__content">
+                    <h1 class="article__content__title">Море</h1>
+                    <p class="article__content__text">Всяка година през топлите летни месеци, българските плажове се посещават от милиони.
+                        Топлото море, съчетано с красивите жълти плажове, е предпоставка за чудесна почивка. По българското черноморие има всичко!
+                        От известните и утвърдени курорти като Златни пясъци и Слънчев бряг чак да закътани, малки, девствени плажове, чакащи, 
+                        с вълнението на бистрите си води, нови посетители. Освен за отдих, необятното море е особено подходящо и за други дейности
+                        като риболов, мореплаване и морски спортове. Покрай красивите брегове, сините дълбини са дом на много видове риба.
+                    </p>
+                </div>
+                <div class="col-6 col-s-12 container article__content">   
+                    <div class="show">
+                        <img class="container__pic slide2__pic" src="images/nature/sea/arc-of-tylenovo.jpg" alt="Арка Тюленово">
+                        <img class="container__pic slide2__pic" src="images/nature/sea/bolata.jpg" alt="Залив Болата">
+                        <img class="container__pic slide2__pic" src="images/nature/sea/golden_sands.jpg" alt="Златни Пясъци">
+                        <img class="container__pic slide2__pic" src="images/nature/sea/rosenec.jpg" alt="Плаж Росенец">
+                        <button class="button button--next" onclick="secondSlide(1)"></button>
+                        <button class="button button--previous" onclick="secondSlide(-1)"></button>
+                        <div class="hint" id="slide2" style="right: 0;">Арка Тюленово</div>
+                    </div>
+                </div>  
+            </div>
+        </article>
+        <p class="linkToMenu">
+            <a href="#menu" class="toMenu" title="Начало">Към начало</a>
+        </p>
+        
+    </main>
+    <script>
+        $(document).ready(function() {
+            $(".header__title--small, .toMenu").mouseenter(function() {
+                $(this).css("color","red")
+            })
+            $(".header__title--small, .toMenu").mouseout(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            $(".header__title--small, .toMenu").mousedown(function() {
+                $(this).css("color","gray")
+            })
+            $(".header__title--small, .toMenu").mouseup(function() {
+                $(this).css("color","rgb(27, 165, 0)")
+            })
+            if (window.innerWidth > 600) {
+                $("#first").insertBefore($("#second"));
+            };
+            $(window).resize(function(){
+                if (window.innerWidth < 600) {
+                    $("#second").insertBefore($("#first"));
+                };
+                if (window.innerWidth > 600) {
+                    $("#first").insertBefore($("#second"));
+            };
+            });        
+        });
+        
+    </script>
+    <script src="scripts/slideshow.js"></script>
+</body>
+</html>

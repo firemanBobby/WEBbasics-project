@@ -1,0 +1,72 @@
+.mainheader {
+    height: 30vw;
+}
+
+.mainheader__box {
+    height: 100%;
+    align-content: center;
+}
+.mainheader__slogan {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 3vw;
+    color: orange;
+}
+
+.mainheader__title {
+    font-size: 5vw;
+    text-align: center;
+}
+
+.mainheader__logo {
+    align-content: center;
+    width: 90%;
+    height: auto;
+}
+
+p {
+    text-align: center;
+}
+
+
+.map {
+    max-width: 75%;
+    height: auto;
+}
+
+address {
+    padding: 15px;
+    background-color: rgb(235, 177, 68);
+    font-size: 2vw;
+}
+
+@media only screen and (max-width: 600px) {
+
+    .mainheader {
+        height: auto;
+    }
+    .mainheader__title {
+        font-size: 10vw;
+    }
+    .mainheader__slogan {
+        align-content: center;
+        height: 32vw;
+        font-size: 5vw;
+    }
+    .article__content__text {
+        font-size: 4vw;
+    }
+    .map {
+        margin-left: 12.5%;
+    }
+
+    p > a {
+        font-size: 4vw;
+    }
+    
+    address {
+        font-size: 3vw;
+        padding: 2vw;
+    }
+}
